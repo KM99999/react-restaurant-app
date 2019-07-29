@@ -1,16 +1,11 @@
 import React, { Component } from 'react';
-import { Jumbotron, Container, Row, Col, Image, Button } from "react-bootstrap";
+import { Container} from "react-bootstrap";
+import Jumbo from './Jumbo'
 
 class Home extends Component {
     render() {
         return (
-            <Container>
-                <Jumbotron>
-                    <h2>
-                        Welcome to Mama's Restaurant
-                    </h2>
-                </Jumbotron>
-            </Container>
+            <Jumbo/>
         );
     }
 }
